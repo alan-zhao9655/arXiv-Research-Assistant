@@ -1,1 +1,9 @@
 .env
+venv/
+__pycache__/
+node_modules/
+.DS_Store
+*.pyc
+.vscode/
+backend/papers.json
+backend/papers_with_embeddings.json
